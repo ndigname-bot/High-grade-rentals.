@@ -1,0 +1,138 @@
+/* RESET */
+* {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PAGE BACKGROUND */
+body {
+    background: #eef3f9;  /* soft plain background */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background: #eef3f9;
+    padding: 30px 20px;
+    text-align: center;
+    color: #003bb5;
+}
+
+header h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+/* IMAGE FLEX ROW */
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.image-row img {
+    width: 350px;
+    height: 200px;
+    border-radius: 10px;
+    border: none;        /* remove border */
+    box-shadow: none;    /* remove shadow */
+    background: none;    /* no background */
+    outline: none;       /* no outline */
+    transition: transform .3s;
+}
+
+.image-row img:hover {
+    transform: scale(1.07);
+}
+
+/* HERO SECTION */
+.hero {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px 40px;
+    text-align: center;
+
+    background: none;  /* remove white background */
+    border: none;      /* remove borders */
+    box-shadow: none;  /* remove shadow */
+}
+
+.hero h2 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* BUTTON */
+.btn {
+    padding: 18px 40px;
+    background: #0a4cff;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+}
+
+.btn:hover {
+    background: #003bb5;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: #0a4cff;
+    color: white;
+    padding: 15px;
+    margin-top: auto;
+}
+.footer-link {
+    color: #ffffff;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    background-color:black;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+.footer-link:hover {
+    background-color: #413333;
+    transition: 0.3s;
+    animation:backwards;
+}
+nav ul {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:white;
+    padding:20px 10px;
+    border-radius: 20px;
+    border:oldlace;
+    background-color:#1e4bd2;
+    text-align: top left;
+    font-size: 0.5rem;
+    margin-right:10px;
+    margin-left: 40px;}
+    nav ul li{
+        display:flex;
+        font-size:medium;
+        font-weight:bold;
+        color:white;
+        border:oldlace;
+      border-radius:5px;
+      background-color: #eef3f9;
+    padding: 5px 10px;
+    }
